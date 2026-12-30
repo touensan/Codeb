@@ -5,7 +5,7 @@
 日常模式直接使用兼容 OpenAI 的 API；本机 Codeb 通过 Termux 在手机上运行官方 Codex，也可通过 SSH 使用服务器上的 Codex。
 原生 Android / Kotlin / Jetpack Compose，支持中文、English、日本語。
 
-[夸克网盘离线下载 · 最新版本及历史包](https://pan.quark.cn/s/90c82ccf7344) · [官网](https://codeb.baiyun.si/) · [Skills 市场](https://codeb.baiyun.si/skills/) · [配置教程](https://api.baiyun.si/docs/codeb/) · [功能与限制](docs/LOCAL_CLIENT.md)
+[主程序官网下载](https://codeb.baiyun.si/downloads/codeb-0.2.31.apk) · [GitHub Releases](https://github.com/touensan/Codeb/releases) · [官网](https://codeb.baiyun.si/) · [Skills 市场](https://codeb.baiyun.si/skills/) · [配置教程](https://api.baiyun.si/docs/codeb/) · [功能与限制](docs/LOCAL_CLIENT.md)
 
 当前源码版本为 **0.2.17（versionCode 21）**。本机运行时的可运行检查见 `node tools/check-local-runtime.cjs`。
 
@@ -19,9 +19,9 @@
 
 ## 固定下载与历史版本
 
-[主程序、历史版本和本机环境包](https://pan.quadk.cn/s/90c82ccf7344) · [原夸克备用地址](https://pan.quark.cn/s/90c82ccf7344)
+主程序最新版本请从[官网](https://codeb.baiyun.si/)下载，历史版本和环境包可在 [GitHub Releases](https://github.com/touensan/Codeb/releases) 中查找。
 
-这是永久公开分享，无提取码。`pan.quadk.cn` 是用户指定的第三方分享入口，原夸克地址作为备用。分享内固定维护两个文件夹，后续版本继续追加，沿用同一分享链接：
+如果在中国大陆下载缓慢或连接不稳定，可改用[夸克网盘备用下载](https://pan.quark.cn/s/90c82ccf7344)或[第三方分享入口](https://pan.quadk.cn/s/90c82ccf7344)。分享无需提取码，包含以下两个文件夹。
 
 | 文件夹 | 下载内容 |
 | --- | --- |
@@ -74,7 +74,7 @@ ADB 入口只打开开发者选项：USB 调试确认、无线调试配对由用
 
 ## 安装与升级
 
-官网下载正式安装包为 [0.2.31](https://codeb.baiyun.si/downloads/codeb-0.2.31.apk)，约 4.7MB，可用同路径的 [.sha256](https://codeb.baiyun.si/downloads/codeb-0.2.31.apk.sha256) 校验，应用内检查更新同步提供升级。[GitHub 既有主程序 Release](https://github.com/touensan/Codeb/releases/latest) 仍为 0.2.17 历史包，最新包请使用官网或固定分享。Android 8.0 及以上；本机环境包需要 ARM64 Android，也可选择 Termux。
+官网下载正式安装包为 [0.2.31](https://codeb.baiyun.si/downloads/codeb-0.2.31.apk)，约 4.7MB，可用同路径的 [.sha256](https://codeb.baiyun.si/downloads/codeb-0.2.31.apk.sha256) 校验，应用内检查更新同步提供升级。[GitHub 既有主程序 Release](https://github.com/touensan/Codeb/releases/latest) 仍为 0.2.17 历史包，最新包请使用官网。Android 8.0 及以上；本机环境包需要 ARM64 Android，也可选择 Termux。
 正式包关闭调试模式和调试 API，不带 `dev` 版本后缀。
 
 为让已有白云Codeb 用户覆盖升级并保留聊天、SSH 和 API 配置，正式版沿用原安装包名
