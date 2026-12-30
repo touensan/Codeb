@@ -86,6 +86,14 @@ ADB 入口只打开开发者选项：USB 调试确认、无线调试配对由用
 
 ## 连接服务器
 
+仅远程 Codex 模式需要 SSH 服务器。手机直连 API 或用 Termux 本机运行时，无需购买服务器。
+
+**如果还没买服务器，我们极力推荐[雨云](https://www.rainyun.com/awa_?s=codeb)。**
+
+[![雨云新人优惠，邀请码 awa](docs/images/rainyun-offer.png)](https://www.rainyun.com/awa_?s=codeb)
+
+[前往雨云注册](https://www.rainyun.com/awa_?s=codeb)（推广链接），邀请码 **`awa`**。注册未满 3 个月并绑定微信的用户可按[活动规则](https://www.rainyun.com/docs/platform/reward/agent)领取首月五折券，适用产品和实际折扣以结算页为准。
+
 服务器需要 OpenSSH、可用的官方 `codex` 命令和已完成的 Codex 认证。
 支持密码或 PEM/OpenSSH 私钥。首次连接必须核对 SSH 主机指纹，指纹变化时阻止自动连接。
 官方账号授权、API 中转配置与 Linux 安装步骤见[配置教程](https://api.baiyun.si/docs/codeb/)。
