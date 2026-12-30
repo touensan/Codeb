@@ -129,3 +129,12 @@ CODEX_REMOTE_KEY_PASSWORD
 
 Codeb is an open-source native Android client for remote Codex over SSH, on-device Codex through Termux,
 and OpenAI-compatible API conversations. You can build and install the app yourself.
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>
