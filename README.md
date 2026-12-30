@@ -5,7 +5,7 @@
 日常模式直接使用兼容 OpenAI 的 API；本机 Codeb 通过 Termux 在手机上运行官方 Codex，也可通过 SSH 使用服务器上的 Codex。
 原生 Android / Kotlin / Jetpack Compose，支持中文、English、日本語。
 
-[最新版本及历史包](https://pan.quadk.cn/s/90c82ccf7344) · [官网](https://codeb.baiyun.si/) · [Skills 市场](https://codeb.baiyun.si/skills/) · [配置教程](https://api.baiyun.si/docs/codeb/) · [功能与限制](docs/LOCAL_CLIENT.md)
+[夸克网盘离线下载 · 最新版本及历史包](https://pan.quark.cn/s/90c82ccf7344) · [官网](https://codeb.baiyun.si/) · [Skills 市场](https://codeb.baiyun.si/skills/) · [配置教程](https://api.baiyun.si/docs/codeb/) · [功能与限制](docs/LOCAL_CLIENT.md)
 
 当前源码版本为 **0.2.17（versionCode 21）**。本机运行时的可运行检查见 `node tools/check-local-runtime.cjs`。
 
